@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from syste_info import full_system_info
+from system_info import full_system_info
 
 app = FastAPI(title="My 1st API as DevOps Engineer, Name: Chandra Shekar Nalubola")
 
