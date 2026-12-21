@@ -1,3 +1,6 @@
+# Task: Check Server CPU and Disk Health Using Command-Line Usage Values
+# and Environment Variable Thresholds, and Display Results in JSON Format
+
 import os
 import sys
 import json
