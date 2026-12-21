@@ -1,3 +1,6 @@
+# Task: Search Multiple Servers in an Inventory Using Comma-Separated User Input
+# and Display Server Name, Type, and Disk Size or a Server Not Found Message
+
 import json
 
 server_info = [
