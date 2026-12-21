@@ -1,3 +1,6 @@
+# Task: Create a Reusable Function Using psutil to Collect Local Server CPU,
+# Memory, and Disk Usage Percentages and Return Them as a Python Dictionary
+
 import psutil
 import json
 
