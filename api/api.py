@@ -1,3 +1,6 @@
+# Task: Build a REST API Using FastAPI with GET Endpoints
+# to Display a Welcome Message, Local Server Metrics, and Personal Information
+
 from fastapi import FastAPI
 from system_info import full_system_info
 
