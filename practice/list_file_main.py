@@ -1,4 +1,7 @@
 
+# Task: List Files and Subdirectories in Multiple User-Specified Folders
+# Using Functions and Exception Handling for Invalid Paths and Permission Errors
+
 import os
 
 def list_files_in_folder(folder):
