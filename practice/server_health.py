@@ -1,4 +1,6 @@
- 
+# Task: Collect Local Server Information and Monitor CPU, Memory, and Disk Usage
+# Using psutil and platform, and Generate a Health Report Based on Predefined Thresholds 
+
 import psutil
 import platform
 
